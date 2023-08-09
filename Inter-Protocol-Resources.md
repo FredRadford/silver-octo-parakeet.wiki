@@ -61,7 +61,8 @@
 ## 8. Lending
 1. >	Umee	https://umee.cc/
 ## 9. Staking Summary and Services	
-1. > Restake https://www.restake.net/
+1. > Restake.App https://restake.app/osmosis
+1. > Restake https://www.restake.net/ (Cosmos coming soon)
 1. > stake.agoric.com
 ## 10. BLD Custodians
 ## 11. BLD OTC 
