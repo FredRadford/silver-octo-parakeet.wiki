@@ -9,11 +9,12 @@
 1. > Source - Agoric Github	https://github.com/Agoric/agoric-sdk/tree/master/packages/inter-protocol
 1. > Inter Protocol Github	https://github.com/inter-protocol
 1. > Lite Paper	https://inter.trade/litepaper
+1. > Installing the Agoric SDK https://docs.agoric.com/guides/getting-started/
 ## 3. Socials
 1. > Website	https://inter.trade
 1. > Twitter	https://twitter.com/inter_protocol
 1. > Discord Invite	https://discord.com/invite/interprotocol
-1. > Discord General	
+1. > Discord General	https://discord.gg/interprotocol
 1. > Forum	https://community.agoric.com/c/inter-protocol/5
 1. > Governance	to Agoric chain or to EC forum?
 1. > Blog	https://inter.trade/blog
@@ -22,15 +23,17 @@
 1. > LinkedIn	https://www.linkedin.com/company/interprotocol/
 1. > YouTube	https://www.youtube.com/@InterProtocol
 1. > 
-1. > PSM Analytics	https://analytics.inter.trade
-1. > Dashboard	https://info.inter.trade/
+1. > PSM Analytics	https://info.inter.trade/psm?chain=mainnet&range=day
+1. > Vault Analytics	https://info.inter.trade/vaults?chain=mainnet&range=day
+1. > Reserve Analytics https://info.inter.trade/reserve?chain=mainnet&range=day
+
 
 ## 4. Marketing
 1. > Brand Book	https://company-240108.frontify.com/d/BBwv7ZQncLa3/guidelines#/basics/logo
 ## 5. Exchanges
-1. > CoinList	https://pro.coinlist.co/trader/BLD-USD	IST not listed
+1. > CoinList	https://pro.coinlist.co/trader/BLD-USD	BLDF, not IST listed
 1. > Crescent	https://app.crescent.network/farm?search=ist	
-1. > Huobi	https://www.huobi.com/en-us/exchange/bld_usdt	IST not listed
+1. > Huobi	https://www.huobi.com/en-us/exchange/bld_usdt	BLD, not IST listed
 1. > Osmosis	https://app.osmosis.zone/pool/837	Many pools
 1. > Shade 	https://app.shadeprotocol.io/bridge	IST/SILK & BLD/SHD
 ## 6. Pools
@@ -76,7 +79,9 @@
 1. > Agoric Smart Wallet	https://wallet.agoric.app/wallet/
 1. > Agoric Oracle Network	https://inter.trade/oracle-network
 1. > Osmosis	IST and BLD as a Fee token
-1. > Akash	
-1. > Omniflex	
-
+1. > Akash	Use IST to pay for services (coming soon)
+1. > Omniflex	Use IST to pay for NFTs
+1. > Calculated  Finance	https://calculated.fi/ use IST for Dollar Cost Averaging (DCA) strategies
+1. > Umee	https://app.umee.cc/#/markets borrow and lend IST 
+1. > Osmosis https://app.osmosis.zone/ use IST for gas fees
 
